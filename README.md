@@ -2,15 +2,6 @@
 
 **Bioinformatics & Computational Biology | Genomics | Reproducible Scientific Workflows**
 
-
-## Featured projects
-
-| Project | Focus |
-| --- | --- |
-| [Nextflow Germline Variant Calling](https://github.com/bukhtawarbashir08-tech/nextflow-germline-variant-calling) | Modular FASTQ-to-VCF workflow, quality control and GIAB benchmarking. Targeted HG002 SNP F1: 0.9975; INDEL F1: 0.9942. |
-| [GATK HaplotypeCaller Optimization](https://github.com/bukhtawarbashir08-tech/gatk-haplotypecaller-giab-benchmark) | Controlled parameter comparison using GIAB truth data, precision, recall and false-positive analysis. |
-| [Klebsiella WGS & AMR Analysis](https://github.com/bukhtawarbashir08-tech/Klebsiella-WGS-AMR-Analysis) | Bacterial whole-genome sequencing and antimicrobial resistance profiling (repository under development). |
-
 ## Research interests
 
 - Cancer genomics and transcriptomics
