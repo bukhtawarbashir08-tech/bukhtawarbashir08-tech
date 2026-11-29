@@ -1,10 +1,7 @@
-# Bukhtawar Bashir
+
 
 **Bioinformatics & Computational Biology | Genomics | Reproducible Scientific Workflows**
 
-I work at the intersection of molecular biology, statistics and computational genomics, with a focus on developing reproducible analytical workflows and extracting biologically meaningful insights from high-throughput sequencing data.
-
-MPhil in Applied Molecular Biology & Forensic Sciences — Centre for Applied Molecular Biology (CAMB), University of the Punjab, Pakistan.
 
 ## Featured projects
 
