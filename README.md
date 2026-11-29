@@ -2,7 +2,7 @@
 
 **Bioinformatics & Computational Biology | Genomics | Reproducible Scientific Workflows**
 
-## Research interests
+## Research Interests
 
 - Cancer genomics and transcriptomics
 - Cross-cohort biomarker discovery and statistical machine learning
